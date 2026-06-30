@@ -1,0 +1,9 @@
+.cache/
+__pycache__/
+*.pyc
+# Exclude generated output reports but keep sample input
+*_report.xlsx
+*_comparison*.xlsx
+*.har
+.DS_Store
+.env

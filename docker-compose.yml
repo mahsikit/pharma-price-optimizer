@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  drugdb-price-compare:
+    build: .
+    container_name: drugdb-price-compare
+    ports:
+      - "8504:8504"
+    volumes:
+      - ./.cache:/app/.cache
+    restart: unless-stopped
